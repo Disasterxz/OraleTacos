@@ -1,6 +1,6 @@
 # Descargas de ¡Órale Tacos!
 
-Generado automáticamente el 2026-12-02 por `scripts/estadisticas.mjs`.
+Generado automáticamente el 2026-12-03 por `scripts/estadisticas.mjs`.
 Fuente: contador `download_count` de cada asset de los releases de GitHub.
 
 **Total acumulado: 62 descargas**
