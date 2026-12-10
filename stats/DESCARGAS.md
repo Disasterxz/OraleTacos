@@ -1,9 +1,9 @@
 # Descargas de ¡Órale Tacos!
 
-Generado automáticamente el 2026-12-09 por `scripts/estadisticas.mjs`.
+Generado automáticamente el 2026-12-10 por `scripts/estadisticas.mjs`.
 Fuente: contador `download_count` de cada asset de los releases de GitHub.
 
-**Total acumulado: 63 descargas**
+**Total acumulado: 64 descargas**
 
 ## Por versión (acumulado)
 
@@ -39,14 +39,14 @@ Fuente: contador `download_count` de cada asset de los releases de GitHub.
 | OraleTacos-v5.4.apk | v5.4 | 3 |
 | OraleTacos-v5.5.apk | v5.5 | 2 |
 | OraleTacos-v5.6.apk | v5.6 | 2 |
-| OraleTacos-v5.9.apk | v5.9 | 8 |
+| OraleTacos-v5.9.apk | v5.9 | 9 |
 
 ## Por mes (total)
 
 | Mes | Descargas del mes | Acumulado al cierre |
 |---|---|---|
 | 2026-11 | 62 | 62 |
-| 2026-12 | 1 | 63 |
+| 2026-12 | 2 | 64 |
 
 > El primer mes incluye todas las descargas previas al registro (es aproximado).
 
@@ -267,7 +267,7 @@ Fuente: contador `download_count` de cada asset de los releases de GitHub.
 | Mes | Descargas del mes | Acumulado al cierre |
 |---|---|---|
 | 2026-11 | 7 | 7 |
-| 2026-12 | 1 | 8 |
+| 2026-12 | 2 | 9 |
 
 > Notas: GitHub no guarda historial; el mes se calcula con las fotos diarias de `stats/descargas.json`.
 > Cada descarga cuenta, incluidas las que hace la actualización automática y las de pruebas.
