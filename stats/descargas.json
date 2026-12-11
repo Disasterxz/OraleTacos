@@ -407,9 +407,46 @@
         "OraleTacos-v2.1.apk": 1,
         "OraleTacos-v2.0.apk": 1
       }
+    },
+    {
+      "fecha": "2026-12-11",
+      "total": 64,
+      "assets": {
+        "OraleTacos-5.9.0-Windows-portable.exe": 2,
+        "OraleTacos-v5.9.apk": 9,
+        "OraleTacos-v5.6.apk": 2,
+        "OraleTacos-v5.5.apk": 2,
+        "OraleTacos-v5.4.apk": 3,
+        "OraleTacos-v5.3.apk": 2,
+        "OraleTacos-v5.2.apk": 2,
+        "OraleTacos-v5.1.apk": 1,
+        "OraleTacos-v5.0.apk": 2,
+        "OraleTacos-v4.9.apk": 4,
+        "OraleTacos-v4.8.apk": 2,
+        "OraleTacos-v4.7.apk": 1,
+        "OraleTacos-v4.6.apk": 2,
+        "OraleTacos-v4.5.apk": 2,
+        "OraleTacos-v4.4.apk": 1,
+        "OraleTacos-v4.3.apk": 2,
+        "OraleTacos-v4.2.apk": 2,
+        "OraleTacos-v4.1.apk": 4,
+        "OraleTacos-v4.0.apk": 2,
+        "OraleTacos-v3.9.apk": 2,
+        "OraleTacos-v3.8.apk": 1,
+        "OraleTacos-v3.7.apk": 2,
+        "OraleTacos-v3.6.apk": 1,
+        "OraleTacos-v3.5.apk": 2,
+        "OraleTacos-v3.4.apk": 3,
+        "OraleTacos-v3.3.apk": 1,
+        "OraleTacos-v3.2.apk": 1,
+        "OraleTacos-v3.1.apk": 1,
+        "OraleTacos-v3.0.apk": 1,
+        "OraleTacos-v2.1.apk": 1,
+        "OraleTacos-v2.0.apk": 1
+      }
     }
   ],
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "mensual": [
     {
       "mes": "2026-11",
